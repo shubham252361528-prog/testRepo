@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #3B2A21;
+    text-align: center;
+    padding: 15px;
+}
+
+.logo {
+    color: #F5C16C;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.nav-links {
+    padding: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    text-transform: uppercase;
+    margin: 10px;
+    border: 1px #F5C16C solid;
+    border-radius: 15px;
+    padding:2px 4px 2px 4px;
+    font-size: 0.8rem;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #C8742F;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero-small {
+    font-size: 18px;
+    letter-spacing: 2.5px;
+    font-style: italic;
+}
+
+.hero-title {
+    font-size: 60px;
+    margin: 10px;
+}
+
+.hero-text {
+    margin-bottom: 30px;
+}
+
+.btn {
+    background-color: #3B2A21;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    text-transform: capitalize;
+    border: 3px #F1E5D8 solid;
+}
+
+/* Sections */
+.section {
+    padding: 40px;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 30px;
+    color: #3B2A21;
+}
+
+.about-text {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* Menu */
+.section-light {
+    background-color: #F1E5D8;
+}
+
+.card {
+    background-color: white;
+    display: inline-block;
+    width: 220px;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.card-icon {
+    font-size: 35px;
+}
+
+.card-title {
+    color: #3B2A21;
+}
+
+.card-text {
+    color: #70574A;
+}
+
+.price {
+    color: #A36D5C;
+    font-weight: bold;
+}
